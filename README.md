@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Muhammed Sinan V — DevOps Engineer Portfolio
 
 A professional, dark-first portfolio for a DevOps Engineer. The site is built with semantic HTML, CSS, and lightweight vanilla JavaScript, and it deploys to GitHub Pages through GitHub Actions.
@@ -151,3 +152,7 @@ The `validate` job checks HTML structure, asset references, internal links, requ
 - **Workflow permission error:** confirm Settings → Actions → General allows workflows and the repository Pages source is GitHub Actions.
 - **Environment protected:** verify the `github-pages` environment exists and no required reviewers are blocking deployment.
 - **Unverified Pages URL:** do not document or claim a live URL until GitHub Pages deployment has completed successfully.
+=======
+# sinan-devops-portfolio
+A professional DevOps Engineer portfolio built with HTML, CSS and JavaScript, featuring automated CI/CD using GitHub Actions and free deployment through GitHub Pages.  Copy description
+>>>>>>> 9291ac3992fbc157613a98bc9503e7d77aaeb291
